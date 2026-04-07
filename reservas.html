@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservas — CTG Felipe Portinho</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="antialiased">
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu">
+    <button id="menu-close" class="absolute top-6 right-6 text-2xl" style="color:#E8D5C0;"><i
+        class="fas fa-times"></i></button>
+    <a href="index.html">Inicial</a>
+    <a href="o-ctg.html">O CTG</a>
+    <a href="departamentos.html">Departamentos</a>
+    <a href="novidades.html">Novidades</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="reservas.html">Reservas</a>
+    <a href="contato.html">Contato</a>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="py-4 px-6 scrolled">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-6">
+      <div class="hidden lg:flex items-center gap-6">
+        <a href="index.html" class="nav-link">Inicial</a>
+        <div class="nav-dropdown">
+          <a href="o-ctg.html" class="nav-link">O CTG</a>
+          <div class="nav-dropdown-menu">
+            <a href="o-ctg.html#historia">História</a>
+            <a href="o-ctg.html#patronagem">Patronagem</a>
+            <a href="o-ctg.html#estrutura">Estrutura</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <a href="departamentos.html" class="nav-link">Departamentos</a>
+          <div class="nav-dropdown-menu">
+            <a href="departamentos.html#artistico">Artístico</a>
+            <a href="departamentos.html#cultural">Cultural</a>
+            <a href="departamentos.html#campeiro">Campeiro</a>
+          </div>
+        </div>
+      </div>
+      <a href="index.html" class="flex flex-col items-center gap-1 flex-shrink-0 mx-auto lg:mx-0">
+        <img src="imgs/logo_ctg.png" alt="Logo CTG Felipe Portinho" class="h-16">
+      </a>
+      <div class="hidden lg:flex items-center gap-6">
+        <div class="nav-dropdown">
+          <a href="novidades.html" class="nav-link">Novidades</a>
+          <div class="nav-dropdown-menu">
+            <a href="novidades.html#noticias">Notícias</a>
+            <a href="novidades.html#galeria">Galeria</a>
+          </div>
+        </div>
+        <a href="agenda.html" class="nav-link">Agenda</a>
+        <a href="reservas.html" class="nav-link active">Reservas</a>
+      </div>
+      <button id="menu-btn" class="lg:hidden ml-auto" style="color:#E8D5C0;"><i
+          class="fas fa-bars text-xl"></i></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero" style="padding-top:80px;">
+    <div class="bg-layer"
+      style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1800&q=70');"></div>
+    <div class="overlay-layer"></div>
+    <div class="content-layer">
+      <p class="breadcrumb mb-3"><a href="index.html">Inicial</a><span>/</span>Reservas</p>
+      <h1
+        style="font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,3.8rem);color:#FDFAF5;font-weight:700;">
+        Reservas</h1>
+      <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-top:0.75rem;">
+        <span style="width:60px;height:1px;background:#C9921A;display:block;"></span>
+        <span style="color:#C9921A;font-size:0.75rem;">✦</span>
+        <span style="width:60px;height:1px;background:#C9921A;display:block;"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ESPAÇOS -->
+  <section class="section-light py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12 reveal">
+        <span class="section-label">Nosso espaço</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.5rem);color:#2D1A0E;">Espaços
+          Disponíveis</h2>
+        <div style="width:48px;height:2px;background:#C9921A;margin:1rem auto 0;"></div>
+        <p style="color:#6B5240;margin-top:1rem;max-width:500px;margin-left:auto;margin-right:auto;">
+          O CTG Felipe Portinho disponibiliza seus espaços para festas, eventos corporativos,
+          comemorações e encontros culturais.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 reveal">
+        <div style="background:#F8F3EB;border-top:2px solid #C9921A;overflow:hidden;">
+          <div style="aspect-ratio:4/3;overflow:hidden;">
+            <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=500&q=70" alt="Salão Principal"
+              style="width:100%;height:100%;object-fit:cover;filter:saturate(0.8);" loading="lazy" />
+          </div>
+          <div style="padding:1.5rem;">
+            <h3 style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#2D1A0E;margin-bottom:0.5rem;">Salão
+              Principal</h3>
+            <ul style="list-style:none;padding:0;margin:0 0 1rem;display:flex;flex-direction:column;gap:0.4rem;">
+              <li style="font-size:0.83rem;color:#6B5240;"><i class="fas fa-users"
+                  style="color:#C9921A;margin-right:6px;width:14px;"></i>Capacidade: até 300 pessoas</li>
+              <li style="font-size:0.83rem;color:#6B5240;"><i class="fas fa-music"
+                  style="color:#C9921A;margin-right:6px;width:14px;"></i>Pista de dança</li>
+              <li style="font-size:0.83rem;color:#6B5240;"><i class="fas fa-utensils"
+                  style="color:#C9921A;margin-right:6px;width:14px;"></i>Cozinha equipada</li>
+              <li style="font-size:0.83rem;color:#6B5240;"><i class="fas fa-microphone"
+                  style="color:#C9921A;margin-right:6px;width:14px;"></i>Sonorização completa</li>
+            </ul>
+            <a href="#formulario" class="btn-dark" style="font-size:0.65rem;padding:0.65rem 1.5rem;">Solicitar</a>
+          </div>
+        </div>
+
+        <div style="background:#F8F3EB;border-top:2px solid #C9921A;overflow:hidden;">
+          <div style="aspect-ratio:4/3;overflow:hidden;">
+            <img src="https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45?w=500&q=70" alt="Área Externa"
+              style="width:100%;height:100%;object-fit:cover;filter:saturate(0.8);" loading="lazy" />
+          </div>
+          <div style="padding:1.5rem;">
+            <h3 style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#2D1A0E;margin-bottom:0.5rem;">Área
+              Externa</h3>
+            <ul style="list-style:none;padding:0;margin:0 0 1rem;display:flex;flex-direction:column;gap:0.4rem;">
+              <li style="font-size:0.83rem;color:#6B5240;"><i class="fas fa-users"
+                  style="color:#C9921A;margin-right:6px;width:14px;"></i>Capacidade: até 500 pessoas</li>
+              <li style="font-size:0.83rem;color:#6B5240;"><i class="fas fa-tree"
+                  style="color:#C9921A;margin-right:6px;width:14px;"></i>Espaço ao ar livre</li>
+              <li style="font-size:0.83rem;color:#6B5240;"><i class="fas fa-fire"
+                  style="color:#C9921A;margin-right:6px;width:14px;"></i>Estrutura para churrasco</li>
+              <li style="font-size:0.83rem;color:#6B5240;"><i class="fas fa-parking"
+                  style="color:#C9921A;margin-right:6px;width:14px;"></i>Estacionamento amplo</li>
+            </ul>
+            <a href="#formulario" class="btn-dark" style="font-size:0.65rem;padding:0.65rem 1.5rem;">Solicitar</a>
+          </div>
+        </div>
+
+        <div style="background:#F8F3EB;border-top:2px solid #C9921A;overflow:hidden;">
+          <div style="aspect-ratio:4/3;overflow:hidden;">
+            <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=500&q=70" alt="Pista Campeira"
+              style="width:100%;height:100%;object-fit:cover;filter:saturate(0.8);" loading="lazy" />
+          </div>
+          <div style="padding:1.5rem;">
+            <h3 style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#2D1A0E;margin-bottom:0.5rem;">Pista
+              Campeira</h3>
+            <ul style="list-style:none;padding:0;margin:0 0 1rem;display:flex;flex-direction:column;gap:0.4rem;">
+              <li style="font-size:0.83rem;color:#6B5240;"><i class="fas fa-horse"
+                  style="color:#C9921A;margin-right:6px;width:14px;"></i>Rodeios e eventos campeiros</li>
+              <li style="font-size:0.83rem;color:#6B5240;"><i class="fas fa-users"
+                  style="color:#C9921A;margin-right:6px;width:14px;"></i>Arquibancada</li>
+              <li style="font-size:0.83rem;color:#6B5240;"><i class="fas fa-box"
+                  style="color:#C9921A;margin-right:6px;width:14px;"></i>Estrutura completa</li>
+              <li style="font-size:0.83rem;color:#6B5240;"><i class="fas fa-info"
+                  style="color:#C9921A;margin-right:6px;width:14px;"></i>Consulte disponibilidade</li>
+            </ul>
+            <a href="#formulario" class="btn-dark" style="font-size:0.65rem;padding:0.65rem 1.5rem;">Solicitar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULÁRIO (cream) -->
+  <section id="formulario" class="section-cream py-20 px-6">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-10 reveal">
+        <span class="section-label">Solicite sua reserva</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.5rem);color:#2D1A0E;">Formulário
+          de Reserva</h2>
+        <div style="width:48px;height:2px;background:#C9921A;margin:1rem auto 0;"></div>
+      </div>
+
+      <form class="reveal" style="background:#F8F3EB;padding:2.5rem;border-top:2px solid #C9921A;"
+        onsubmit="return false;">
+
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+          <div>
+            <label
+              style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">Nome
+              Completo *</label>
+            <input type="text" placeholder="Seu nome"
+              style="width:100%;padding:0.75rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;" />
+          </div>
+          <div>
+            <label
+              style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">Telefone
+              *</label>
+            <input type="tel" placeholder="(54) 9 9999-9999"
+              style="width:100%;padding:0.75rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;" />
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+          <div>
+            <label
+              style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">E-mail</label>
+            <input type="email" placeholder="seu@email.com"
+              style="width:100%;padding:0.75rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;" />
+          </div>
+          <div>
+            <label
+              style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">Data
+              do Evento *</label>
+            <input type="date"
+              style="width:100%;padding:0.75rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;" />
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+          <div>
+            <label
+              style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">Espaço
+              Desejado *</label>
+            <select
+              style="width:100%;padding:0.75rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;appearance:none;cursor:pointer;">
+              <option value="">Selecione um espaço</option>
+              <option>Salão Principal</option>
+              <option>Área Externa</option>
+              <option>Pista Campeira</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div>
+            <label
+              style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">Nº
+              de Pessoas *</label>
+            <input type="number" placeholder="Ex: 100" min="1"
+              style="width:100%;padding:0.75rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;" />
+          </div>
+        </div>
+
+        <div class="mb-6">
+          <label
+            style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">Tipo
+            de Evento *</label>
+          <input type="text" placeholder="Ex: Aniversário, Formatura, Casamento..."
+            style="width:100%;padding:0.75rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;" />
+        </div>
+
+        <div class="mb-8">
+          <label
+            style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">Mensagem
+            / Observações</label>
+          <textarea rows="4" placeholder="Descreva seu evento e quaisquer necessidades especiais..."
+            style="width:100%;padding:0.75rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;resize:vertical;"></textarea>
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+          <p style="font-size:0.8rem;color:#8B4A24;">* Campos obrigatórios</p>
+          <button type="submit" class="btn-dark">Enviar Solicitação</button>
+        </div>
+
+      </form>
+
+      <!-- Info adicional -->
+      <div class="grid md:grid-cols-2 gap-6 mt-8 reveal">
+        <div style="padding:1.5rem;border:1px solid rgba(201,146,26,0.2);background:#F8F3EB;">
+          <i class="fas fa-phone" style="color:#C9921A;margin-bottom:0.75rem;display:block;font-size:1.1rem;"></i>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.15em;color:#2D1A0E;text-transform:uppercase;margin-bottom:0.4rem;">
+            Fale Conosco</h4>
+          <p style="font-size:0.85rem;color:#6B5240;">(54) 3342-5993<br />Seg a Sex: 8h às 18h</p>
+        </div>
+        <div style="padding:1.5rem;border:1px solid rgba(201,146,26,0.2);background:#F8F3EB;">
+          <i class="fas fa-map-marker-alt"
+            style="color:#C9921A;margin-bottom:0.75rem;display:block;font-size:1.1rem;"></i>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.15em;color:#2D1A0E;text-transform:uppercase;margin-bottom:0.4rem;">
+            Visite-nos</h4>
+          <p style="font-size:0.85rem;color:#6B5240;">Rua Alberto Balardin, 447<br />Bairro Alberto Borella — Marau, RS
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-4 gap-8 pb-8" style="border-bottom:1px solid rgba(201,169,142,0.2);">
+        <div>
+          <p
+            style="font-family:'Cinzel',serif;font-size:1rem;letter-spacing:0.1em;color:#E8D5C0;margin-bottom:0.25rem;">
+            CTG</p>
+          <p
+            style="font-family:'Playfair Display',serif;font-size:1.4rem;color:#E8B84B;font-style:italic;margin-bottom:0.5rem;">
+            Felipe Portinho</p>
+          <p style="font-size:0.8rem;color:#C9A98E;line-height:1.7;">Relembrar, honrando as tradições do Rio Grande do
+            Sul.</p>
+        </div>
+        <div>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">
+            O CTG</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+            <li><a href="o-ctg.html#historia" style="font-size:0.88rem;">História</a></li>
+            <li><a href="o-ctg.html#patronagem" style="font-size:0.88rem;">Patronagem</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">
+            Links</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+            <li><a href="novidades.html" style="font-size:0.88rem;">Novidades</a></li>
+            <li><a href="agenda.html" style="font-size:0.88rem;">Agenda</a></li>
+            <li><a href="reservas.html" style="font-size:0.88rem;">Reservas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">
+            Contato</h4>
+          <p style="font-size:0.85rem;color:#C9A98E;line-height:1.8;">Rua Alberto Balardin, 447<br />Marau —
+            RS<br />(54) 3342-5993</p>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 pt-6">
+        <p style="font-size:0.78rem;color:#6B5240;">© 2026 CTG Felipe Portinho — Todos os direitos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

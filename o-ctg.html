@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O CTG — CTG Felipe Portinho</title>
+  <meta name="description"
+    content="Conheça a história, patronagem, estrutura e símbolos do CTG Felipe Portinho em Marau, RS." />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="antialiased">
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu">
+    <button id="menu-close" class="absolute top-6 right-6 text-2xl" style="color:#E8D5C0;"><i
+        class="fas fa-times"></i></button>
+    <a href="index.html">Inicial</a>
+    <a href="o-ctg.html">O CTG</a>
+    <a href="departamentos.html">Departamentos</a>
+    <a href="novidades.html">Novidades</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="reservas.html">Reservas</a>
+    <a href="contato.html">Contato</a>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="py-4 px-6 scrolled">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-6">
+      <div class="hidden lg:flex items-center gap-6">
+        <a href="index.html" class="nav-link">Inicial</a>
+        <div class="nav-dropdown">
+          <a href="o-ctg.html" class="nav-link active">O CTG</a>
+          <div class="nav-dropdown-menu">
+            <a href="#historia">História</a>
+            <a href="#patronagem">Patronagem</a>
+            <a href="#estrutura">Estrutura</a>
+            <a href="#simbolos">Símbolos</a>
+            <a href="#regulamentos">Regulamentos</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <a href="departamentos.html" class="nav-link">Departamentos</a>
+          <div class="nav-dropdown-menu">
+            <a href="departamentos.html#artistico">Artístico</a>
+            <a href="departamentos.html#cultural">Cultural</a>
+            <a href="departamentos.html#campeiro">Campeiro</a>
+          </div>
+        </div>
+      </div>
+      <a href="index.html" class="flex flex-col items-center gap-1 flex-shrink-0 mx-auto lg:mx-0">
+        <img src="imgs/logo_ctg.png" alt="Logo CTG Felipe Portinho" class="h-16">
+      </a>
+      <div class="hidden lg:flex items-center gap-6">
+        <div class="nav-dropdown">
+          <a href="novidades.html" class="nav-link">Novidades</a>
+          <div class="nav-dropdown-menu">
+            <a href="novidades.html#noticias">Notícias</a>
+            <a href="novidades.html#galeria">Galeria de Fotos</a>
+            <a href="novidades.html#videos">Vídeos</a>
+            <a href="novidades.html#radio">Programas de Rádio</a>
+          </div>
+        </div>
+        <a href="agenda.html" class="nav-link">Agenda</a>
+        <a href="reservas.html" class="nav-link">Reservas</a>
+      </div>
+      <button id="menu-btn" class="lg:hidden ml-auto" style="color:#E8D5C0;"><i
+          class="fas fa-bars text-xl"></i></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero" style="margin-top:0;padding-top:80px;">
+    <div class="bg-layer" style="background-image:url('imgs/octg.jpg');"></div>
+    <div class="overlay-layer"></div>
+    <div class="content-layer">
+      <p class="breadcrumb mb-3"><a href="index.html">Inicial</a><span>/</span>O CTG</p>
+      <h1
+        style="font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,3.8rem);color:#FDFAF5;font-weight:700;">O
+        CTG</h1>
+      <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-top:0.75rem;">
+        <span style="width:60px;height:1px;background:#C9921A;display:block;"></span>
+        <span style="color:#C9921A;font-size:0.75rem;">✦</span>
+        <span style="width:60px;height:1px;background:#C9921A;display:block;"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION ANCHORS NAV -->
+  <div style="background:#2D1A0E;padding:0.75rem 1.5rem;position:sticky;top:80px;z-index:100;overflow-x:auto;">
+    <div class="max-w-5xl mx-auto flex items-center gap-6 whitespace-nowrap">
+      <a href="#historia"
+        style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9A98E;text-decoration:none;text-transform:uppercase;">História</a>
+      <span style="color:#C9921A;opacity:0.4;">|</span>
+      <a href="#patronagem"
+        style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9A98E;text-decoration:none;text-transform:uppercase;">Patronagem</a>
+      <span style="color:#C9921A;opacity:0.4;">|</span>
+      <a href="#estrutura"
+        style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9A98E;text-decoration:none;text-transform:uppercase;">Estrutura</a>
+      <span style="color:#C9921A;opacity:0.4;">|</span>
+      <a href="#simbolos"
+        style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9A98E;text-decoration:none;text-transform:uppercase;">Símbolos</a>
+      <span style="color:#C9921A;opacity:0.4;">|</span>
+      <a href="#regulamentos"
+        style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9A98E;text-decoration:none;text-transform:uppercase;">Regulamentos</a>
+    </div>
+  </div>
+
+  <!-- HISTÓRIA -->
+  <section id="historia" class="section-light py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="grid lg:grid-cols-5 gap-12 items-start">
+        <div class="lg:col-span-3 reveal">
+          <span class="section-label">Nossa origem</span>
+          <h2
+            style="font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,2.8rem);color:#2D1A0E;margin-bottom:1rem;">
+            Uma História de<br /><em style="color:#8B4A24;">Amor à Tradição</em>
+          </h2>
+          <div style="width:48px;height:2px;background:#C9921A;margin-bottom:1.5rem;"></div>
+          <p style="font-size:1rem;line-height:1.9;color:#4A3322;margin-bottom:1rem;">
+            O CTG Felipe Portinho nasceu do desejo de um grupo de gaúchos apaixonados por sua terra e seus costumes,
+            que se reuniram em Marau, Rio Grande do Sul, para criar um espaço onde a tradição gaúcha pudesse ser
+            preservada, celebrada e transmitida às futuras gerações.
+          </p>
+          <p style="font-size:1rem;line-height:1.9;color:#4A3322;margin-bottom:1rem;">
+            Fundado há mais de quatro décadas, o CTG Felipe Portinho homenageia em seu nome um dos grandes
+            personagens da história gaúcha — Felipe Portinho, herói da tradição farroupilha que lutou pelos
+            ideais de liberdade e identidade do povo riograndense.
+          </p>
+          <p style="font-size:1rem;line-height:1.9;color:#4A3322;margin-bottom:1.5rem;">
+            Ao longo dos anos, o CTG cresceu e consolidou-se como referência cultural em Marau, com invernadas
+            de dança que conquistaram prêmios em festivais regionais e estaduais, incluindo o ENART —
+            Encontro de Artes e Tradição Gaúcha.
+          </p>
+          <blockquote style="border-left:3px solid #C9921A;padding-left:1.25rem;margin:1.5rem 0;">
+            <p
+              style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.1rem;color:#5C3318;line-height:1.7;">
+              "Relembrar, honrando as tradições do Rio Grande do Sul."
+            </p>
+            <cite
+              style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#8B4A24;display:block;margin-top:0.5rem;">—
+              Lema do CTG Felipe Portinho</cite>
+          </blockquote>
+        </div>
+        <div class="lg:col-span-2 reveal">
+          <div style="position:relative;">
+            <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=600&q=70" alt="Tradição gaúcha"
+              style="width:100%;aspect-ratio:3/4;object-fit:cover;filter:saturate(0.8);" />
+            <div
+              style="position:absolute;bottom:-16px;right:-16px;width:100%;height:100%;border:2px solid #C9921A;z-index:-1;">
+            </div>
+          </div>
+          <!-- Timeline -->
+          <div style="margin-top:3rem;padding:1.5rem;background:#F8F3EB;border-top:2px solid #C9921A;">
+            <h4
+              style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#8B4A24;text-transform:uppercase;margin-bottom:1rem;">
+              Marcos históricos</h4>
+            <div style="display:flex;flex-direction:column;gap:0.75rem;">
+              <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+                <span
+                  style="font-family:'Playfair Display',serif;font-weight:700;color:#C9921A;font-size:0.9rem;min-width:40px;">1980</span>
+                <p style="font-size:0.84rem;color:#4A3322;line-height:1.5;">Fundação do CTG Felipe Portinho em Marau, RS
+                </p>
+              </div>
+              <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+                <span
+                  style="font-family:'Playfair Display',serif;font-weight:700;color:#C9921A;font-size:0.9rem;min-width:40px;">1993</span>
+                <p style="font-size:0.84rem;color:#4A3322;line-height:1.5;">Primeira participação no ENART estadual</p>
+              </div>
+              <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+                <span
+                  style="font-family:'Playfair380',serif;font-weight:700;color:#C9921A;font-size:0.9rem;min-width:40px;">2010</span>
+                <p style="font-size:0.84rem;color:#4A3322;line-height:1.5;">Revitalização da sede e ampliação das
+                  instalações</p>
+              </div>
+              <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+                <span
+                  style="font-family:'Playfair Display',serif;font-weight:700;color:#C9921A;font-size:0.9rem;min-width:40px;">2019</span>
+                <p style="font-size:0.84rem;color:#4A3322;line-height:1.5;">5º lugar nas danças tradicionais — ENART
+                  Força B</p>
+              </div>
+              <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+                <span
+                  style="font-family:'Playfair Display',serif;font-weight:700;color:#C9921A;font-size:0.9rem;min-width:40px;">2025</span>
+                <p style="font-size:0.84rem;color:#4A3322;line-height:1.5;">XXXII Fandango da Prenda Jovem</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA EX-PATRÕES (dark photo) -->
+  <section class="section-dark-photo py-20 px-6">
+    <div class="bg-layer"
+      style="background-image:url('https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45?w=1800&q=70');"></div>
+    <div class="overlay-layer"></div>
+    <div class="content-layer max-w-5xl mx-auto">
+      <div class="text-center mb-12 reveal">
+        <span class="section-label">Memória e honra</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);color:#FDFAF5;">Galeria de
+          Ex-Patrões</h2>
+        <p
+          style="color:#C9A98E;margin-top:0.75rem;max-width:500px;margin-left:auto;margin-right:auto;font-size:0.95rem;line-height:1.7;">
+          Homens e mulheres que dedicaram sua liderança à preservação da cultura gaúcha em Marau.
+        </p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 reveal">
+        <!-- Placeholder cards for ex-patrões -->
+        <div style="text-align:center;padding:1.5rem 1rem;border:1px solid rgba(201,146,26,0.25);">
+          <div
+            style="width:80px;height:80px;border-radius:50%;background:rgba(201,169,142,0.15);border:2px solid rgba(201,146,26,0.4);margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;">
+            <i class="fas fa-user" style="color:#C9921A;font-size:1.5rem;opacity:0.7;"></i>
+          </div>
+          <p style="font-family:'Playfair Display',serif;font-size:0.95rem;color:#E8D5C0;margin-bottom:0.25rem;">
+            Ex-Patrão</p>
+          <p style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.12em;color:#C9921A;">Gestão 1980–82</p>
+        </div>
+        <div style="text-align:center;padding:1.5rem 1rem;border:1px solid rgba(201,146,26,0.25);">
+          <div
+            style="width:80px;height:80px;border-radius:50%;background:rgba(201,169,142,0.15);border:2px solid rgba(201,146,26,0.4);margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;">
+            <i class="fas fa-user" style="color:#C9921A;font-size:1.5rem;opacity:0.7;"></i>
+          </div>
+          <p style="font-family:'Playfair Display',serif;font-size:0.95rem;color:#E8D5C0;margin-bottom:0.25rem;">
+            Ex-Patrão</p>
+          <p style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.12em;color:#C9921A;">Gestão 1982–84</p>
+        </div>
+        <div style="text-align:center;padding:1.5rem 1rem;border:1px solid rgba(201,146,26,0.25);">
+          <div
+            style="width:80px;height:80px;border-radius:50%;background:rgba(201,169,142,0.15);border:2px solid rgba(201,146,26,0.4);margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;">
+            <i class="fas fa-user" style="color:#C9921A;font-size:1.5rem;opacity:0.7;"></i>
+          </div>
+          <p style="font-family:'Playfair Display',serif;font-size:0.95rem;color:#E8D5C0;margin-bottom:0.25rem;">
+            Ex-Patrão</p>
+          <p style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.12em;color:#C9921A;">Gestão 1984–86</p>
+        </div>
+        <div style="text-align:center;padding:1.5rem 1rem;border:1px solid rgba(201,146,26,0.25);">
+          <div
+            style="width:80px;height:80px;border-radius:50%;background:rgba(201,169,142,0.15);border:2px solid rgba(201,146,26,0.4);margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;">
+            <i class="fas fa-user" style="color:#C9921A;font-size:1.5rem;opacity:0.7;"></i>
+          </div>
+          <p style="font-family:'Playfair Display',serif;font-size:0.95rem;color:#E8D5C0;margin-bottom:0.25rem;">
+            Ex-Patroa</p>
+          <p style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.12em;color:#C9921A;">Gestão 1986–88</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATRONAGEM -->
+  <section id="patronagem" class="section-cream py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12 reveal">
+        <span class="section-label">Diretoria atual</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);color:#2D1A0E;">Patronagem
+        </h2>
+        <div style="width:48px;height:2px;background:#C9921A;margin:1rem auto 0;"></div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6 reveal">
+        <div style="text-align:center;padding:2rem;background:#F8F3EB;border-top:2px solid #C9921A;">
+          <div
+            style="width:90px;height:90px;border-radius:50%;background:#E8D5C0;border:3px solid #C9921A;margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;">
+            <i class="fas fa-user" style="color:#8B4A24;font-size:2rem;"></i>
+          </div>
+          <h4 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:#2D1A0E;margin-bottom:0.25rem;">Patrão
+          </h4>
+          <p
+            style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9921A;text-transform:uppercase;">
+            Gestão 2024–2026</p>
+          <p style="font-size:0.85rem;color:#6B5240;margin-top:0.5rem;">Responsável pela administração geral do CTG e
+            representação institucional.</p>
+        </div>
+        <div style="text-align:center;padding:2rem;background:#F8F3EB;border-top:2px solid #C9921A;">
+          <div
+            style="width:90px;height:90px;border-radius:50%;background:#E8D5C0;border:3px solid #C9921A;margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;">
+            <i class="fas fa-user" style="color:#8B4A24;font-size:2rem;"></i>
+          </div>
+          <h4 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:#2D1A0E;margin-bottom:0.25rem;">
+            Capatazia</h4>
+          <p
+            style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9921A;text-transform:uppercase;">
+            Gestão 2024–2026</p>
+          <p style="font-size:0.85rem;color:#6B5240;margin-top:0.5rem;">Coordena as atividades internas e o
+            desenvolvimento cultural do CTG.</p>
+        </div>
+        <div style="text-align:center;padding:2rem;background:#F8F3EB;border-top:2px solid #C9921A;">
+          <div
+            style="width:90px;height:90px;border-radius:50%;background:#E8D5C0;border:3px solid #C9921A;margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;">
+            <i class="fas fa-user" style="color:#8B4A24;font-size:2rem;"></i>
+          </div>
+          <h4 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:#2D1A0E;margin-bottom:0.25rem;">
+            Secretaria</h4>
+          <p
+            style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9921A;text-transform:uppercase;">
+            Gestão 2024–2026</p>
+          <p style="font-size:0.85rem;color:#6B5240;margin-top:0.5rem;">Responsável pela documentação e comunicação
+            oficial do CTG.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTRUTURA (dark) -->
+  <section id="estrutura" class="section-dark-photo py-20 px-6">
+    <div class="bg-layer"
+      style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1800&q=70');"></div>
+    <div class="overlay-layer"></div>
+    <div class="content-layer max-w-5xl mx-auto">
+      <div class="text-center mb-12 reveal">
+        <span class="section-label">Nossa sede</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);color:#FDFAF5;">Estrutura
+        </h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+        <div style="text-align:center;padding:1.5rem;border:1px solid rgba(201,146,26,0.3);">
+          <i class="fas fa-music" style="color:#E8B84B;font-size:1.5rem;margin-bottom:0.75rem;display:block;"></i>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.12em;color:#E8D5C0;text-transform:uppercase;margin-bottom:0.5rem;">
+            Salão de Danças</h4>
+          <p style="font-size:0.83rem;color:#C9A98E;line-height:1.6;">Amplo salão para ensaios e apresentações das
+            invernadas.</p>
+        </div>
+        <div style="text-align:center;padding:1.5rem;border:1px solid rgba(201,146,26,0.3);">
+          <i class="fas fa-utensils" style="color:#E8B84B;font-size:1.5rem;margin-bottom:0.75rem;display:block;"></i>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.12em;color:#E8D5C0;text-transform:uppercase;margin-bottom:0.5rem;">
+            Restaurante / Bar</h4>
+          <p style="font-size:0.83rem;color:#C9A98E;line-height:1.6;">Espaço gastronômico com culinária típica gaúcha.
+          </p>
+        </div>
+        <div style="text-align:center;padding:1.5rem;border:1px solid rgba(201,146,26,0.3);">
+          <i class="fas fa-tree" style="color:#E8B84B;font-size:1.5rem;margin-bottom:0.75rem;display:block;"></i>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.12em;color:#E8D5C0;text-transform:uppercase;margin-bottom:0.5rem;">
+            Área Externa</h4>
+          <p style="font-size:0.83rem;color:#C9A98E;line-height:1.6;">Espaço ao ar livre para eventos campeiros e
+            confraternizações.</p>
+        </div>
+        <div style="text-align:center;padding:1.5rem;border:1px solid rgba(201,146,26,0.3);">
+          <i class="fas fa-horse" style="color:#E8B84B;font-size:1.5rem;margin-bottom:0.75rem;display:block;"></i>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.12em;color:#E8D5C0;text-transform:uppercase;margin-bottom:0.5rem;">
+            Pista Campeira</h4>
+          <p style="font-size:0.83rem;color:#C9A98E;line-height:1.6;">Área destinada às atividades do departamento
+            campeiro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SÍMBOLOS -->
+  <section id="simbolos" class="section-light py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12 reveal">
+        <span class="section-label">Identidade</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);color:#2D1A0E;">Símbolos do
+          CTG</h2>
+        <div style="width:48px;height:2px;background:#C9921A;margin:1rem auto 0;"></div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 reveal">
+        <div style="padding:2rem;background:#F8F3EB;border-top:2px solid #C9921A;text-align:center;">
+          <div style="font-size:3rem;margin-bottom:1rem;">🏅</div>
+          <h4 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:#2D1A0E;margin-bottom:0.75rem;">Emblema
+          </h4>
+          <p style="font-size:0.88rem;color:#6B5240;line-height:1.7;">O emblema do CTG Felipe Portinho representa a
+            tradição, a história e os valores do povo gaúcho.</p>
+        </div>
+        <div style="padding:2rem;background:#F8F3EB;border-top:2px solid #C9921A;text-align:center;">
+          <div style="font-size:3rem;margin-bottom:1rem;">🎵</div>
+          <h4 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:#2D1A0E;margin-bottom:0.75rem;">Hino
+          </h4>
+          <p style="font-size:0.88rem;color:#6B5240;line-height:1.7;">O hino do CTG Felipe Portinho exalta as tradições
+            gaúchas e o espírito de pertencimento à sua comunidade.</p>
+        </div>
+        <div style="padding:2rem;background:#F8F3EB;border-top:2px solid #C9921A;text-align:center;">
+          <div style="font-size:3rem;margin-bottom:1rem;">🏳️</div>
+          <h4 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:#2D1A0E;margin-bottom:0.75rem;">
+            Bandeira</h4>
+          <p style="font-size:0.88rem;color:#6B5240;line-height:1.7;">As cores e o brasão que identificam o CTG em
+            eventos, festivais e cerimônias oficiais.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGULAMENTOS (cream) -->
+  <section id="regulamentos" class="section-cream py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12 reveal">
+        <span class="section-label">Documentos</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);color:#2D1A0E;">
+          Regulamentos</h2>
+        <div style="width:48px;height:2px;background:#C9921A;margin:1rem auto 0;"></div>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6 reveal">
+        <a href="#"
+          style="display:flex;align-items:center;gap:1rem;padding:1.5rem;background:#F8F3EB;border:1px solid rgba(201,146,26,0.2);text-decoration:none;transition:border-color 0.3s;"
+          class="hover:border-yellow-600">
+          <i class="fas fa-file-pdf" style="color:#C9921A;font-size:1.5rem;"></i>
+          <div>
+            <h4
+              style="font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.12em;color:#2D1A0E;text-transform:uppercase;margin-bottom:0.25rem;">
+              Carta de Princípios</h4>
+            <p style="font-size:0.82rem;color:#6B5240;">Princípios fundamentais que guiam o CTG.</p>
+          </div>
+          <i class="fas fa-download" style="color:#C9921A;margin-left:auto;opacity:0.6;"></i>
+        </a>
+        <a href="#"
+          style="display:flex;align-items:center;gap:1rem;padding:1.5rem;background:#F8F3EB;border:1px solid rgba(201,146,26,0.2);text-decoration:none;">
+          <i class="fas fa-file-pdf" style="color:#C9921A;font-size:1.5rem;"></i>
+          <div>
+            <h4
+              style="font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.12em;color:#2D1A0E;text-transform:uppercase;margin-bottom:0.25rem;">
+              Estatuto Social</h4>
+            <p style="font-size:0.82rem;color:#6B5240;">Normas estatutárias do CTG Felipe Portinho.</p>
+          </div>
+          <i class="fas fa-download" style="color:#C9921A;margin-left:auto;opacity:0.6;"></i>
+        </a>
+        <a href="#"
+          style="display:flex;align-items:center;gap:1rem;padding:1.5rem;background:#F8F3EB;border:1px solid rgba(201,146,26,0.2);text-decoration:none;">
+          <i class="fas fa-file-pdf" style="color:#C9921A;font-size:1.5rem;"></i>
+          <div>
+            <h4
+              style="font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.12em;color:#2D1A0E;text-transform:uppercase;margin-bottom:0.25rem;">
+              Hinos</h4>
+            <p style="font-size:0.82rem;color:#6B5240;">Letra e música dos hinos do CTG e do RS.</p>
+          </div>
+          <i class="fas fa-download" style="color:#C9921A;margin-left:auto;opacity:0.6;"></i>
+        </a>
+        <a href="#"
+          style="display:flex;align-items:center;gap:1rem;padding:1.5rem;background:#F8F3EB;border:1px solid rgba(201,146,26,0.2);text-decoration:none;">
+          <i class="fas fa-file-pdf" style="color:#C9921A;font-size:1.5rem;"></i>
+          <div>
+            <h4
+              style="font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.12em;color:#2D1A0E;text-transform:uppercase;margin-bottom:0.25rem;">
+              Regulamentos Internos</h4>
+            <p style="font-size:0.82rem;color:#6B5240;">Normas internas de conduta e funcionamento.</p>
+          </div>
+          <i class="fas fa-download" style="color:#C9921A;margin-left:auto;opacity:0.6;"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-4 gap-8 pb-8" style="border-bottom:1px solid rgba(201,169,142,0.2);">
+        <div class="md:col-span-1">
+          <p
+            style="font-family:'Cinzel',serif;font-size:1rem;letter-spacing:0.1em;color:#E8D5C0;margin-bottom:0.25rem;">
+            CTG</p>
+          <p
+            style="font-family:'Playfair Display',serif;font-size:1.4rem;color:#E8B84B;font-style:italic;margin-bottom:0.5rem;">
+            Felipe Portinho</p>
+          <p style="font-size:0.8rem;color:#C9A98E;line-height:1.7;">Relembrar, honrando as tradições do Rio Grande do
+            Sul.</p>
+        </div>
+        <div>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">
+            O CTG</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+            <li><a href="#historia" style="font-size:0.88rem;">História</a></li>
+            <li><a href="#patronagem" style="font-size:0.88rem;">Patronagem</a></li>
+            <li><a href="#estrutura" style="font-size:0.88rem;">Estrutura</a></li>
+            <li><a href="#simbolos" style="font-size:0.88rem;">Símbolos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">
+            Departamentos</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+            <li><a href="departamentos.html#artistico" style="font-size:0.88rem;">Artístico</a></li>
+            <li><a href="departamentos.html#cultural" style="font-size:0.88rem;">Cultural</a></li>
+            <li><a href="departamentos.html#campeiro" style="font-size:0.88rem;">Campeiro</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">
+            Contato</h4>
+          <p style="font-size:0.85rem;color:#C9A98E;line-height:1.8;">Rua Alberto Balardin, 447<br />Marau —
+            RS<br />(54) 3342-5993</p>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 pt-6">
+        <p style="font-size:0.78rem;color:#6B5240;">© 2026 CTG Felipe Portinho — Todos os direitos reservados</p>
+        <p style="font-size:0.78rem;color:#6B5240;">Marau, Rio Grande do Sul, Brasil</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

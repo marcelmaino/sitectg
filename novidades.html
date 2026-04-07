@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Novidades — CTG Felipe Portinho</title>
+  <meta name="description" content="Notícias, galeria de fotos, vídeos e programas de rádio do CTG Felipe Portinho." />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="antialiased">
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu">
+    <button id="menu-close" class="absolute top-6 right-6 text-2xl" style="color:#E8D5C0;"><i
+        class="fas fa-times"></i></button>
+    <a href="index.html">Inicial</a>
+    <a href="o-ctg.html">O CTG</a>
+    <a href="departamentos.html">Departamentos</a>
+    <a href="novidades.html">Novidades</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="reservas.html">Reservas</a>
+    <a href="contato.html">Contato</a>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="py-4 px-6 scrolled">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-6">
+      <div class="hidden lg:flex items-center gap-6">
+        <a href="index.html" class="nav-link">Inicial</a>
+        <div class="nav-dropdown">
+          <a href="o-ctg.html" class="nav-link">O CTG</a>
+          <div class="nav-dropdown-menu">
+            <a href="o-ctg.html#historia">História</a>
+            <a href="o-ctg.html#patronagem">Patronagem</a>
+            <a href="o-ctg.html#estrutura">Estrutura</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <a href="departamentos.html" class="nav-link">Departamentos</a>
+          <div class="nav-dropdown-menu">
+            <a href="departamentos.html#artistico">Artístico</a>
+            <a href="departamentos.html#cultural">Cultural</a>
+            <a href="departamentos.html#campeiro">Campeiro</a>
+          </div>
+        </div>
+      </div>
+      <a href="index.html" class="flex flex-col items-center gap-1 flex-shrink-0 mx-auto lg:mx-0">
+        <img src="imgs/logo_ctg.png" alt="Logo CTG Felipe Portinho" class="h-16">
+      </a>
+      <div class="hidden lg:flex items-center gap-6">
+        <div class="nav-dropdown">
+          <a href="novidades.html" class="nav-link active">Novidades</a>
+          <div class="nav-dropdown-menu">
+            <a href="#noticias">Notícias</a>
+            <a href="#galeria">Galeria de Fotos</a>
+            <a href="#videos">Vídeos</a>
+            <a href="#radio">Programas de Rádio</a>
+          </div>
+        </div>
+        <a href="agenda.html" class="nav-link">Agenda</a>
+        <a href="reservas.html" class="nav-link">Reservas</a>
+      </div>
+      <button id="menu-btn" class="lg:hidden ml-auto" style="color:#E8D5C0;"><i
+          class="fas fa-bars text-xl"></i></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero" style="padding-top:80px;">
+    <div class="bg-layer" style="background-image:url('imgs/novidades.jpg');"></div>
+    <div class="overlay-layer"></div>
+    <div class="content-layer">
+      <p class="breadcrumb mb-3"><a href="index.html">Inicial</a><span>/</span>Novidades</p>
+      <h1
+        style="font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,3.8rem);color:#FDFAF5;font-weight:700;">
+        Novidades</h1>
+      <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-top:0.75rem;">
+        <span style="width:60px;height:1px;background:#C9921A;display:block;"></span>
+        <span style="color:#C9921A;font-size:0.75rem;">✦</span>
+        <span style="width:60px;height:1px;background:#C9921A;display:block;"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TABS NAV -->
+  <div style="background:#2D1A0E;padding:0.75rem 1.5rem;position:sticky;top:80px;z-index:100;overflow-x:auto;">
+    <div class="max-w-5xl mx-auto flex items-center gap-6 whitespace-nowrap">
+      <a href="#noticias"
+        style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9A98E;text-decoration:none;text-transform:uppercase;">Notícias</a>
+      <span style="color:#C9921A;opacity:0.4;">|</span>
+      <a href="#galeria"
+        style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9A98E;text-decoration:none;text-transform:uppercase;">Galeria
+        de Fotos</a>
+      <span style="color:#C9921A;opacity:0.4;">|</span>
+      <a href="#videos"
+        style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9A98E;text-decoration:none;text-transform:uppercase;">Vídeos</a>
+      <span style="color:#C9921A;opacity:0.4;">|</span>
+      <a href="#radio"
+        style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9A98E;text-decoration:none;text-transform:uppercase;">Programas
+        de Rádio</a>
+    </div>
+  </div>
+
+  <!-- NOTÍCIAS -->
+  <section id="noticias" class="section-light py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-12 reveal">
+        <span class="section-label">Fique por dentro</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.5rem);color:#2D1A0E;">Últimas
+          Notícias</h2>
+        <div style="width:48px;height:2px;background:#C9921A;margin-top:0.75rem;"></div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 reveal">
+        <article style="background:#F8F3EB;border-top:2px solid #C9921A;">
+          <div style="aspect-ratio:16/9;overflow:hidden;">
+            <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=600&q=70" alt="Fandango"
+              style="width:100%;height:100%;object-fit:cover;filter:saturate(0.8);" loading="lazy" />
+          </div>
+          <div style="padding:1.5rem;">
+            <span
+              style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.18em;color:#8B4A24;text-transform:uppercase;">31
+              Mai 2025</span>
+            <h3
+              style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#2D1A0E;margin:0.5rem 0 0.75rem;line-height:1.3;">
+              XXXII Fandango da Prenda Jovem 2025</h3>
+            <p style="font-size:0.87rem;color:#6B5240;line-height:1.7;margin-bottom:1rem;">A 32ª edição do Fandango da
+              Prenda Jovem reuniu talentos de toda a região em uma noite especial de celebração da cultura gaúcha.</p>
+            <a href="#"
+              style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#8B4A24;text-decoration:none;border-bottom:1px solid #C9921A;">Leia
+              mais →</a>
+          </div>
+        </article>
+
+        <article style="background:#F8F3EB;border-top:2px solid #C9921A;">
+          <div style="aspect-ratio:16/9;overflow:hidden;">
+            <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=600&q=70" alt="Solidariedade"
+              style="width:100%;height:100%;object-fit:cover;filter:saturate(0.8);" loading="lazy" />
+          </div>
+          <div style="padding:1.5rem;">
+            <span
+              style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.18em;color:#8B4A24;text-transform:uppercase;">13
+              Abr 2020</span>
+            <h3
+              style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#2D1A0E;margin:0.5rem 0 0.75rem;line-height:1.3;">
+              CTG entrega alimentos à comunidade de Marau</h3>
+            <p style="font-size:0.87rem;color:#6B5240;line-height:1.7;margin-bottom:1rem;">Em gesto de solidariedade,
+              membros do CTG se organizaram para distribuir cestas básicas e materiais de higiene a famílias em
+              necessidade.</p>
+            <a href="#"
+              style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#8B4A24;text-decoration:none;border-bottom:1px solid #C9921A;">Leia
+              mais →</a>
+          </div>
+        </article>
+
+        <article style="background:#F8F3EB;border-top:2px solid #C9921A;">
+          <div style="aspect-ratio:16/9;overflow:hidden;">
+            <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=600&q=70" alt="ENART"
+              style="width:100%;height:100%;object-fit:cover;filter:saturate(0.8);" loading="lazy" />
+          </div>
+          <div style="padding:1.5rem;">
+            <span
+              style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.18em;color:#8B4A24;text-transform:uppercase;">02
+              Mar 2020</span>
+            <h3
+              style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#2D1A0E;margin:0.5rem 0 0.75rem;line-height:1.3;">
+              5º lugar nas danças tradicionais — ENART 2019</h3>
+            <p style="font-size:0.87rem;color:#6B5240;line-height:1.7;margin-bottom:1rem;">A invernada adulta do CTG
+              Felipe Portinho conquistou o 5º lugar no Encontro de Artes e Tradição Gaúcha, categoria Força B.</p>
+            <a href="#"
+              style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#8B4A24;text-decoration:none;border-bottom:1px solid #C9921A;">Leia
+              mais →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA (dark) -->
+  <section id="galeria" class="section-dark-photo py-20 px-6">
+    <div class="bg-layer"
+      style="background-image:url('https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=1800&q=70');background-attachment:fixed;">
+    </div>
+    <div class="overlay-layer" style="background:rgba(29,16,8,0.88);"></div>
+    <div class="content-layer max-w-6xl mx-auto">
+      <div class="mb-12 reveal">
+        <span class="section-label">Memórias em imagens</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.5rem);color:#FDFAF5;">Galeria de
+          Fotos</h2>
+        <div style="width:48px;height:2px;background:#C9921A;margin-top:0.75rem;"></div>
+      </div>
+
+      <!-- Albums -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        <div style="position:relative;overflow:hidden;cursor:pointer;" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=500&q=70"
+            alt="Jantar do Associado 2024" style="width:100%;aspect-ratio:4/3;object-fit:cover;" loading="lazy" />
+          <div
+            style="position:absolute;inset:0;background:linear-gradient(to top,rgba(29,16,8,0.9) 0%,transparent 60%);">
+          </div>
+          <div style="position:absolute;bottom:0;left:0;right:0;padding:1.25rem;">
+            <p
+              style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.15em;color:#E8B84B;text-transform:uppercase;margin-bottom:0.25rem;">
+              2024</p>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#FDFAF5;">Jantar e Baile do Associado
+              2024</h4>
+          </div>
+        </div>
+        <div style="position:relative;overflow:hidden;cursor:pointer;" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45?w=500&q=70" alt="Concurso Interno 2024"
+            style="width:100%;aspect-ratio:4/3;object-fit:cover;" loading="lazy" />
+          <div
+            style="position:absolute;inset:0;background:linear-gradient(to top,rgba(29,16,8,0.9) 0%,transparent 60%);">
+          </div>
+          <div style="position:absolute;bottom:0;left:0;right:0;padding:1.25rem;">
+            <p
+              style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.15em;color:#E8B84B;text-transform:uppercase;margin-bottom:0.25rem;">
+              2024</p>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#FDFAF5;">Concurso Interno 2024</h4>
+          </div>
+        </div>
+        <div style="position:relative;overflow:hidden;cursor:pointer;" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=500&q=70" alt="ENARTINHO 2024"
+            style="width:100%;aspect-ratio:4/3;object-fit:cover;" loading="lazy" />
+          <div
+            style="position:absolute;inset:0;background:linear-gradient(to top,rgba(29,16,8,0.9) 0%,transparent 60%);">
+          </div>
+          <div style="position:absolute;bottom:0;left:0;right:0;padding:1.25rem;">
+            <p
+              style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.15em;color:#E8B84B;text-transform:uppercase;margin-bottom:0.25rem;">
+              2024</p>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#FDFAF5;">ENARTINHO 2024 Marau</h4>
+          </div>
+        </div>
+        <div style="position:relative;overflow:hidden;cursor:pointer;" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=70" alt="Revitalização CTG"
+            style="width:100%;aspect-ratio:4/3;object-fit:cover;" loading="lazy" />
+          <div
+            style="position:absolute;inset:0;background:linear-gradient(to top,rgba(29,16,8,0.9) 0%,transparent 60%);">
+          </div>
+          <div style="position:absolute;bottom:0;left:0;right:0;padding:1.25rem;">
+            <p
+              style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.15em;color:#E8B84B;text-transform:uppercase;margin-bottom:0.25rem;">
+              2023</p>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#FDFAF5;">Revitalização CTG</h4>
+          </div>
+        </div>
+        <div style="position:relative;overflow:hidden;cursor:pointer;" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=500&q=70" alt="Concurso Interno 2023"
+            style="width:100%;aspect-ratio:4/3;object-fit:cover;" loading="lazy" />
+          <div
+            style="position:absolute;inset:0;background:linear-gradient(to top,rgba(29,16,8,0.9) 0%,transparent 60%);">
+          </div>
+          <div style="position:absolute;bottom:0;left:0;right:0;padding:1.25rem;">
+            <p
+              style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.15em;color:#E8B84B;text-transform:uppercase;margin-bottom:0.25rem;">
+              2023</p>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#FDFAF5;">Concurso Interno 2023</h4>
+          </div>
+        </div>
+        <div style="position:relative;overflow:hidden;cursor:pointer;" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=500&q=70" alt="Fandango 2022"
+            style="width:100%;aspect-ratio:4/3;object-fit:cover;" loading="lazy" />
+          <div
+            style="position:absolute;inset:0;background:linear-gradient(to top,rgba(29,16,8,0.9) 0%,transparent 60%);">
+          </div>
+          <div style="position:absolute;bottom:0;left:0;right:0;padding:1.25rem;">
+            <p
+              style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.15em;color:#E8B84B;text-transform:uppercase;margin-bottom:0.25rem;">
+              2022</p>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#FDFAF5;">Fandango da Prenda 2022</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VÍDEOS (light) -->
+  <section id="videos" class="section-cream py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-12 reveal">
+        <span class="section-label">Assista</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.5rem);color:#2D1A0E;">Vídeos</h2>
+        <div style="width:48px;height:2px;background:#C9921A;margin-top:0.75rem;"></div>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        <div style="background:#F8F3EB;border-top:2px solid #C9921A;">
+          <div
+            style="aspect-ratio:16/9;background:#2D1A0E;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;">
+            <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=500&q=60" alt=""
+              style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.4;" />
+            <div
+              style="position:relative;z-index:2;width:52px;height:52px;border-radius:50%;border:2px solid #C9921A;display:flex;align-items:center;justify-content:center;background:rgba(29,16,8,0.7);cursor:pointer;">
+              <i class="fas fa-play" style="color:#E8B84B;font-size:1rem;margin-left:3px;"></i>
+            </div>
+          </div>
+          <div style="padding:1.25rem;">
+            <p
+              style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.15em;color:#8B4A24;text-transform:uppercase;margin-bottom:0.4rem;">
+              2025</p>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#2D1A0E;">XXXII Fandango da Prenda
+              Jovem</h4>
+          </div>
+        </div>
+        <div style="background:#F8F3EB;border-top:2px solid #C9921A;">
+          <div
+            style="aspect-ratio:16/9;background:#2D1A0E;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;">
+            <img src="https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45?w=500&q=60" alt=""
+              style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.4;" />
+            <div
+              style="position:relative;z-index:2;width:52px;height:52px;border-radius:50%;border:2px solid #C9921A;display:flex;align-items:center;justify-content:center;background:rgba(29,16,8,0.7);cursor:pointer;">
+              <i class="fas fa-play" style="color:#E8B84B;font-size:1rem;margin-left:3px;"></i>
+            </div>
+          </div>
+          <div style="padding:1.25rem;">
+            <p
+              style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.15em;color:#8B4A24;text-transform:uppercase;margin-bottom:0.4rem;">
+              2024</p>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#2D1A0E;">Concurso Interno 2024 —
+              Highlights</h4>
+          </div>
+        </div>
+        <div style="background:#F8F3EB;border-top:2px solid #C9921A;">
+          <div
+            style="aspect-ratio:16/9;background:#2D1A0E;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;">
+            <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=500&q=60" alt=""
+              style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.4;" />
+            <div
+              style="position:relative;z-index:2;width:52px;height:52px;border-radius:50%;border:2px solid #C9921A;display:flex;align-items:center;justify-content:center;background:rgba(29,16,8,0.7);cursor:pointer;">
+              <i class="fas fa-play" style="color:#E8B84B;font-size:1rem;margin-left:3px;"></i>
+            </div>
+          </div>
+          <div style="padding:1.25rem;">
+            <p
+              style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.15em;color:#8B4A24;text-transform:uppercase;margin-bottom:0.4rem;">
+              2024</p>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#2D1A0E;">ENARTINHO 2024 — Danças
+              Tradicionais</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RÁDIO (dark) -->
+  <section id="radio" class="section-dark-photo py-20 px-6">
+    <div class="bg-layer"
+      style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1800&q=70');"></div>
+    <div class="overlay-layer"></div>
+    <div class="content-layer max-w-5xl mx-auto">
+      <div class="mb-12 reveal">
+        <span class="section-label">No ar</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.5rem);color:#FDFAF5;">Programas
+          de Rádio</h2>
+        <div style="width:48px;height:2px;background:#C9921A;margin-top:0.75rem;"></div>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6 reveal">
+        <div style="padding:1.5rem;border:1px solid rgba(201,146,26,0.3);display:flex;align-items:flex-start;gap:1rem;">
+          <div
+            style="width:48px;height:48px;border-radius:50%;border:1px solid #C9921A;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <i class="fas fa-microphone" style="color:#E8B84B;"></i>
+          </div>
+          <div>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#FDFAF5;margin-bottom:0.4rem;">Programa
+              Gauchada</h4>
+            <p style="font-size:0.83rem;color:#C9A98E;line-height:1.6;margin-bottom:0.75rem;">Programa semanal com
+              música nativista, entrevistas e notícias do movimento tradicionalista.</p>
+            <a href="#" class="btn-primary" style="font-size:0.65rem;padding:0.5rem 1rem;">Ouvir</a>
+          </div>
+        </div>
+        <div style="padding:1.5rem;border:1px solid rgba(201,146,26,0.3);display:flex;align-items:flex-start;gap:1rem;">
+          <div
+            style="width:48px;height:48px;border-radius:50%;border:1px solid #C9921A;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <i class="fas fa-microphone" style="color:#E8B84B;"></i>
+          </div>
+          <div>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#FDFAF5;margin-bottom:0.4rem;">Tradição
+              em Foco</h4>
+            <p style="font-size:0.83rem;color:#C9A98E;line-height:1.6;margin-bottom:0.75rem;">Especial mensal com
+              histórias, poemas e declamações da cultura gaúcha.</p>
+            <a href="#" class="btn-primary" style="font-size:0.65rem;padding:0.5rem 1rem;">Ouvir</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-4 gap-8 pb-8" style="border-bottom:1px solid rgba(201,169,142,0.2);">
+        <div>
+          <p
+            style="font-family:'Cinzel',serif;font-size:1rem;letter-spacing:0.1em;color:#E8D5C0;margin-bottom:0.25rem;">
+            CTG</p>
+          <p
+            style="font-family:'Playfair Display',serif;font-size:1.4rem;color:#E8B84B;font-style:italic;margin-bottom:0.5rem;">
+            Felipe Portinho</p>
+          <p style="font-size:0.8rem;color:#C9A98E;line-height:1.7;">Relembrar, honrando as tradições do Rio Grande do
+            Sul.</p>
+        </div>
+        <div>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">
+            O CTG</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+            <li><a href="o-ctg.html#historia" style="font-size:0.88rem;">História</a></li>
+            <li><a href="o-ctg.html#patronagem" style="font-size:0.88rem;">Patronagem</a></li>
+            <li><a href="o-ctg.html#estrutura" style="font-size:0.88rem;">Estrutura</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">
+            Novidades</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+            <li><a href="#noticias" style="font-size:0.88rem;">Notícias</a></li>
+            <li><a href="#galeria" style="font-size:0.88rem;">Galeria de Fotos</a></li>
+            <li><a href="#videos" style="font-size:0.88rem;">Vídeos</a></li>
+            <li><a href="#radio" style="font-size:0.88rem;">Programas de Rádio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">
+            Contato</h4>
+          <p style="font-size:0.85rem;color:#C9A98E;line-height:1.8;">Rua Alberto Balardin, 447<br />Marau —
+            RS<br />(54) 3342-5993</p>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 pt-6">
+        <p style="font-size:0.78rem;color:#6B5240;">© 2026 CTG Felipe Portinho — Todos os direitos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato — CTG Felipe Portinho</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body class="antialiased">
+
+<!-- MOBILE MENU -->
+<div id="mobile-menu">
+  <button id="menu-close" class="absolute top-6 right-6 text-2xl" style="color:#E8D5C0;"><i class="fas fa-times"></i></button>
+  <a href="index.html">Inicial</a>
+  <a href="o-ctg.html">O CTG</a>
+  <a href="departamentos.html">Departamentos</a>
+  <a href="novidades.html">Novidades</a>
+  <a href="agenda.html">Agenda</a>
+  <a href="reservas.html">Reservas</a>
+  <a href="contato.html">Contato</a>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="py-4 px-6 scrolled">
+  <div class="max-w-7xl mx-auto flex items-center justify-between gap-6">
+    <div class="hidden lg:flex items-center gap-6">
+      <a href="index.html" class="nav-link">Inicial</a>
+      <div class="nav-dropdown">
+        <a href="o-ctg.html" class="nav-link">O CTG</a>
+        <div class="nav-dropdown-menu">
+          <a href="o-ctg.html#historia">História</a>
+          <a href="o-ctg.html#patronagem">Patronagem</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="departamentos.html" class="nav-link">Departamentos</a>
+        <div class="nav-dropdown-menu">
+          <a href="departamentos.html#artistico">Artístico</a>
+          <a href="departamentos.html#cultural">Cultural</a>
+          <a href="departamentos.html#campeiro">Campeiro</a>
+        </div>
+      </div>
+    </div>
+    <a href="index.html" class="flex flex-col items-center gap-1 flex-shrink-0 mx-auto lg:mx-0">
+      <div class="logo-badge" style="width:52px;height:52px;">
+        <svg viewBox="0 0 64 64" width="40" height="40" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#C9921A" stroke-width="1.2"><circle cx="32" cy="32" r="28"/><circle cx="32" cy="32" r="22" stroke-opacity="0.5"/></g>
+          <text x="32" y="26" text-anchor="middle" font-family="Cinzel,serif" font-size="5.5" fill="#C9921A" letter-spacing="1">CTG</text>
+          <text x="32" y="34" text-anchor="middle" font-family="Cinzel,serif" font-size="4" fill="#E8D5C0" letter-spacing="0.5">FELIPE</text>
+          <text x="32" y="41" text-anchor="middle" font-family="Cinzel,serif" font-size="4" fill="#E8D5C0" letter-spacing="0.5">PORTINHO</text>
+          <text x="32" y="50" text-anchor="middle" font-family="Lato,sans-serif" font-size="3.2" fill="#C9921A" letter-spacing="2">✦ MARAU · RS ✦</text>
+        </svg>
+      </div>
+    </a>
+    <div class="hidden lg:flex items-center gap-6">
+      <div class="nav-dropdown">
+        <a href="novidades.html" class="nav-link">Novidades</a>
+        <div class="nav-dropdown-menu">
+          <a href="novidades.html#noticias">Notícias</a>
+          <a href="novidades.html#galeria">Galeria</a>
+        </div>
+      </div>
+      <a href="agenda.html" class="nav-link">Agenda</a>
+      <a href="reservas.html" class="nav-link">Reservas</a>
+    </div>
+    <button id="menu-btn" class="lg:hidden ml-auto" style="color:#E8D5C0;"><i class="fas fa-bars text-xl"></i></button>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero" style="padding-top:80px;">
+  <div class="bg-layer" style="background-image:url('https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=1800&q=70');"></div>
+  <div class="overlay-layer"></div>
+  <div class="content-layer">
+    <p class="breadcrumb mb-3"><a href="index.html">Inicial</a><span>/</span>Contato</p>
+    <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,3.8rem);color:#FDFAF5;font-weight:700;">Contato</h1>
+    <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-top:0.75rem;">
+      <span style="width:60px;height:1px;background:#C9921A;display:block;"></span>
+      <span style="color:#C9921A;font-size:0.75rem;">✦</span>
+      <span style="width:60px;height:1px;background:#C9921A;display:block;"></span>
+    </div>
+  </div>
+</div>
+
+<!-- CONTATO MAIN -->
+<section class="section-light py-20 px-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="grid lg:grid-cols-5 gap-12">
+
+      <!-- Info -->
+      <div class="lg:col-span-2 reveal">
+        <span class="section-label">Fale conosco</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.4rem);color:#2D1A0E;margin-bottom:1.5rem;">Entre em Contato</h2>
+
+        <div style="display:flex;flex-direction:column;gap:1.5rem;margin-bottom:2rem;">
+          <div style="display:flex;align-items:flex-start;gap:1rem;">
+            <div style="width:44px;height:44px;border:1px solid #C9921A;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+              <i class="fas fa-map-marker-alt" style="color:#C9921A;"></i>
+            </div>
+            <div>
+              <h4 style="font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;margin-bottom:0.35rem;">Endereço</h4>
+              <p style="font-size:0.9rem;color:#4A3322;line-height:1.7;">Rua Alberto Balardin, 447<br />Bairro Alberto Borella<br />Marau — RS — Brasil</p>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:flex-start;gap:1rem;">
+            <div style="width:44px;height:44px;border:1px solid #C9921A;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+              <i class="fas fa-phone" style="color:#C9921A;"></i>
+            </div>
+            <div>
+              <h4 style="font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;margin-bottom:0.35rem;">Telefone</h4>
+              <p style="font-size:0.9rem;color:#4A3322;"><a href="tel:+555433425993" style="color:#8B4A24;">(54) 3342-5993</a></p>
+              <p style="font-size:0.78rem;color:#8B6254;margin-top:0.2rem;">Seg a Sex: 8h às 18h</p>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:flex-start;gap:1rem;">
+            <div style="width:44px;height:44px;border:1px solid #C9921A;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+              <i class="fab fa-facebook-f" style="color:#C9921A;"></i>
+            </div>
+            <div>
+              <h4 style="font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;margin-bottom:0.35rem;">Facebook</h4>
+              <p style="font-size:0.9rem;"><a href="https://facebook.com/CtgFelipePortinho" target="_blank" style="color:#8B4A24;">@CtgFelipePortinho</a></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mapa placeholder -->
+        <div style="border:1px solid #E8D5C0;overflow:hidden;">
+          <div style="background:#E8D5C0;height:220px;display:flex;align-items:center;justify-content:center;position:relative;">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=60" alt="Localização" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(0.5) brightness(0.7);" />
+            <div style="position:relative;z-index:2;text-align:center;padding:1rem;">
+              <i class="fas fa-map-pin" style="color:#E8B84B;font-size:2rem;margin-bottom:0.5rem;display:block;"></i>
+              <p style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#FDFAF5;text-transform:uppercase;">CTG Felipe Portinho</p>
+              <p style="font-size:0.78rem;color:#E8D5C0;margin-top:0.25rem;">Marau — RS</p>
+              <a href="https://www.google.com/maps/search/CTG+Felipe+Portinho+Marau+RS" target="_blank" class="btn-primary" style="display:inline-block;margin-top:0.75rem;font-size:0.6rem;padding:0.5rem 1rem;">Ver no Mapa</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulário -->
+      <div class="lg:col-span-3 reveal">
+        <form style="background:#F8F3EB;padding:2.5rem;border-top:2px solid #C9921A;" onsubmit="return false;">
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.3rem;color:#2D1A0E;margin-bottom:1.5rem;">Envie uma mensagem</h3>
+
+          <div class="grid md:grid-cols-2 gap-5 mb-5">
+            <div>
+              <label style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">Nome *</label>
+              <input type="text" placeholder="Seu nome" style="width:100%;padding:0.7rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;" />
+            </div>
+            <div>
+              <label style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">E-mail *</label>
+              <input type="email" placeholder="seu@email.com" style="width:100%;padding:0.7rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;" />
+            </div>
+          </div>
+
+          <div class="mb-5">
+            <label style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">Telefone</label>
+            <input type="tel" placeholder="(54) 9 9999-9999" style="width:100%;padding:0.7rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;" />
+          </div>
+
+          <div class="mb-5">
+            <label style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">Assunto *</label>
+            <select style="width:100%;padding:0.7rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;appearance:none;">
+              <option value="">Selecione um assunto</option>
+              <option>Informações Gerais</option>
+              <option>Associação</option>
+              <option>Reserva de Espaço</option>
+              <option>Invernadas / Dança</option>
+              <option>Departamento Campeiro</option>
+              <option>Imprensa</option>
+              <option>Outro</option>
+            </select>
+          </div>
+
+          <div class="mb-6">
+            <label style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.15em;color:#5C3318;text-transform:uppercase;display:block;margin-bottom:0.5rem;">Mensagem *</label>
+            <textarea rows="5" placeholder="Escreva sua mensagem aqui..." style="width:100%;padding:0.7rem 1rem;border:1px solid #E8D5C0;background:#FDFAF5;font-family:'Lato',sans-serif;font-size:0.9rem;color:#2D1A0E;outline:none;resize:vertical;"></textarea>
+          </div>
+
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+            <p style="font-size:0.78rem;color:#8B4A24;">* Campos obrigatórios</p>
+            <button type="submit" class="btn-dark">Enviar Mensagem</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ASSOCIE-SE (dark) -->
+<section class="section-dark-photo py-20 px-6 text-center">
+  <div class="bg-layer" style="background-image:url('https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=1800&q=70');"></div>
+  <div class="overlay-layer" style="background:rgba(29,16,8,0.82);"></div>
+  <div class="content-layer max-w-2xl mx-auto reveal">
+    <span class="section-label">Faça parte</span>
+    <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);color:#FDFAF5;margin-bottom:1rem;">
+      Torne-se um Associado
+    </h2>
+    <p style="color:#C9A98E;line-height:1.8;margin-bottom:2rem;">
+      Junte-se à família CTG Felipe Portinho. Associe-se e faça parte de uma das mais
+      ricas tradições culturais do Rio Grande do Sul.
+    </p>
+    <a href="tel:+555433425993" class="btn-primary">
+      <i class="fas fa-phone" style="margin-right:8px;font-size:0.75rem;"></i>
+      Ligue para Saber Mais
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-12 px-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="grid md:grid-cols-4 gap-8 pb-8" style="border-bottom:1px solid rgba(201,169,142,0.2);">
+      <div>
+        <p style="font-family:'Cinzel',serif;font-size:1rem;letter-spacing:0.1em;color:#E8D5C0;margin-bottom:0.25rem;">CTG</p>
+        <p style="font-family:'Playfair Display',serif;font-size:1.4rem;color:#E8B84B;font-style:italic;margin-bottom:0.5rem;">Felipe Portinho</p>
+        <p style="font-size:0.8rem;color:#C9A98E;line-height:1.7;">Relembrar, honrando as tradições do Rio Grande do Sul.</p>
+      </div>
+      <div>
+        <h4 style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">O CTG</h4>
+        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+          <li><a href="o-ctg.html#historia" style="font-size:0.88rem;">História</a></li>
+          <li><a href="o-ctg.html#patronagem" style="font-size:0.88rem;">Patronagem</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">Links</h4>
+        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+          <li><a href="novidades.html" style="font-size:0.88rem;">Novidades</a></li>
+          <li><a href="agenda.html" style="font-size:0.88rem;">Agenda</a></li>
+          <li><a href="reservas.html" style="font-size:0.88rem;">Reservas</a></li>
+          <li><a href="contato.html" style="font-size:0.88rem;">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">Endereço</h4>
+        <p style="font-size:0.85rem;color:#C9A98E;line-height:1.8;">Rua Alberto Balardin, 447<br />Bairro Alberto Borella<br />Marau — RS — Brasil<br />(54) 3342-5993</p>
+      </div>
+    </div>
+    <div class="flex flex-col md:flex-row items-center justify-between gap-4 pt-6">
+      <p style="font-size:0.78rem;color:#6B5240;">© 2026 CTG Felipe Portinho — Todos os direitos reservados</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

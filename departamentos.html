@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Departamentos — CTG Felipe Portinho</title>
+  <meta name="description"
+    content="Conheça os departamentos Artístico, Cultural e Campeiro do CTG Felipe Portinho em Marau, RS." />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="antialiased">
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu">
+    <button id="menu-close" class="absolute top-6 right-6 text-2xl" style="color:#E8D5C0;"><i
+        class="fas fa-times"></i></button>
+    <a href="index.html">Inicial</a>
+    <a href="o-ctg.html">O CTG</a>
+    <a href="departamentos.html">Departamentos</a>
+    <a href="novidades.html">Novidades</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="reservas.html">Reservas</a>
+    <a href="contato.html">Contato</a>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="py-4 px-6 scrolled">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-6">
+      <div class="hidden lg:flex items-center gap-6">
+        <a href="index.html" class="nav-link">Inicial</a>
+        <div class="nav-dropdown">
+          <a href="o-ctg.html" class="nav-link">O CTG</a>
+          <div class="nav-dropdown-menu">
+            <a href="o-ctg.html#historia">História</a>
+            <a href="o-ctg.html#patronagem">Patronagem</a>
+            <a href="o-ctg.html#estrutura">Estrutura</a>
+            <a href="o-ctg.html#simbolos">Símbolos</a>
+            <a href="o-ctg.html#regulamentos">Regulamentos</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <a href="departamentos.html" class="nav-link active">Departamentos</a>
+          <div class="nav-dropdown-menu">
+            <a href="#artistico">Artístico</a>
+            <a href="#cultural">Cultural</a>
+            <a href="#campeiro">Campeiro</a>
+          </div>
+        </div>
+      </div>
+      <a href="index.html" class="flex flex-col items-center gap-1 flex-shrink-0 mx-auto lg:mx-0">
+        <img src="imgs/logo_ctg.png" alt="Logo CTG Felipe Portinho" class="h-16">
+      </a>
+      <div class="hidden lg:flex items-center gap-6">
+        <div class="nav-dropdown">
+          <a href="novidades.html" class="nav-link">Novidades</a>
+          <div class="nav-dropdown-menu">
+            <a href="novidades.html#noticias">Notícias</a>
+            <a href="novidades.html#galeria">Galeria de Fotos</a>
+            <a href="novidades.html#videos">Vídeos</a>
+          </div>
+        </div>
+        <a href="agenda.html" class="nav-link">Agenda</a>
+        <a href="reservas.html" class="nav-link">Reservas</a>
+      </div>
+      <button id="menu-btn" class="lg:hidden ml-auto" style="color:#E8D5C0;"><i
+          class="fas fa-bars text-xl"></i></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero" style="padding-top:80px;">
+    <div class="bg-layer" style="background-image:url('imgs/departamentos.jpg');"></div>
+    <div class="overlay-layer"></div>
+    <div class="content-layer">
+      <p class="breadcrumb mb-3"><a href="index.html">Inicial</a><span>/</span>Departamentos</p>
+      <h1
+        style="font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,3.8rem);color:#FDFAF5;font-weight:700;">
+        Departamentos</h1>
+      <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-top:0.75rem;">
+        <span style="width:60px;height:1px;background:#C9921A;display:block;"></span>
+        <span style="color:#C9921A;font-size:0.75rem;">✦</span>
+        <span style="width:60px;height:1px;background:#C9921A;display:block;"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TABS NAV -->
+  <div style="background:#2D1A0E;padding:0.75rem 1.5rem;position:sticky;top:80px;z-index:100;">
+    <div class="max-w-5xl mx-auto flex items-center gap-6">
+      <a href="#artistico"
+        style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9A98E;text-decoration:none;text-transform:uppercase;">Artístico</a>
+      <span style="color:#C9921A;opacity:0.4;">|</span>
+      <a href="#cultural"
+        style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9A98E;text-decoration:none;text-transform:uppercase;">Cultural</a>
+      <span style="color:#C9921A;opacity:0.4;">|</span>
+      <a href="#campeiro"
+        style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#C9A98E;text-decoration:none;text-transform:uppercase;">Campeiro</a>
+    </div>
+  </div>
+
+  <!-- ===== ARTÍSTICO ===== -->
+  <section id="artistico" class="section-light py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="grid lg:grid-cols-2 gap-12 items-center mb-16">
+        <div class="reveal">
+          <span class="section-label">Departamento</span>
+          <h2
+            style="font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,2.8rem);color:#2D1A0E;margin-bottom:1rem;">
+            Artístico
+          </h2>
+          <div style="width:48px;height:2px;background:#C9921A;margin-bottom:1.5rem;"></div>
+          <p style="font-size:1rem;line-height:1.9;color:#4A3322;margin-bottom:1rem;">
+            O Departamento Artístico é o coração pulsante do CTG Felipe Portinho. Por meio da dança,
+            da música e das artes cênicas, nossas invernadas preservam e divulgam as manifestações
+            culturais do Rio Grande do Sul.
+          </p>
+          <p style="font-size:1rem;line-height:1.9;color:#4A3322;margin-bottom:1.5rem;">
+            Com coordenação especializada e dedicada, o departamento cuida da formação artística
+            desde as crianças na Escolinha até os adultos que representam o CTG em competições estaduais.
+          </p>
+        </div>
+        <div class="reveal">
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=700&q=70" alt="Dança gaúcha"
+            style="width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(0.8);" />
+        </div>
+      </div>
+
+      <!-- Invernadas grid -->
+      <h3 class="reveal"
+        style="font-family:'Cinzel',serif;font-size:0.8rem;letter-spacing:0.2em;text-align:center;color:#8B4A24;text-transform:uppercase;margin-bottom:2rem;">
+        Nossas Invernadas</h3>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 reveal">
+        <div style="padding:1.5rem;background:#F8F3EB;border-left:3px solid #C9921A;">
+          <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#2D1A0E;margin-bottom:0.5rem;">Escolinha
+          </h4>
+          <p style="font-size:0.85rem;color:#6B5240;line-height:1.6;">Iniciação à dança gaúcha para as crianças,
+            plantando a semente da tradição.</p>
+        </div>
+        <div style="padding:1.5rem;background:#F8F3EB;border-left:3px solid #C9921A;">
+          <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#2D1A0E;margin-bottom:0.5rem;">Pré Mirim
+          </h4>
+          <p style="font-size:0.85rem;color:#6B5240;line-height:1.6;">Crianças de 6 a 9 anos aprimorando os primeiros
+            passos da dança tradicional.</p>
+        </div>
+        <div style="padding:1.5rem;background:#F8F3EB;border-left:3px solid #C9921A;">
+          <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#2D1A0E;margin-bottom:0.5rem;">Mirim</h4>
+          <p style="font-size:0.85rem;color:#6B5240;line-height:1.6;">Jovens de 10 a 13 anos desenvolvendo habilidades e
+            amor pela cultura gaúcha.</p>
+        </div>
+        <div style="padding:1.5rem;background:#F8F3EB;border-left:3px solid #C9921A;">
+          <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#2D1A0E;margin-bottom:0.5rem;">Juvenil
+          </h4>
+          <p style="font-size:0.85rem;color:#6B5240;line-height:1.6;">Adolescentes de 14 a 17 anos representando o CTG
+            em competições regionais.</p>
+        </div>
+        <div style="padding:1.5rem;background:#F8F3EB;border-left:3px solid #C9921A;">
+          <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#2D1A0E;margin-bottom:0.5rem;">Adulta
+          </h4>
+          <p style="font-size:0.85rem;color:#6B5240;line-height:1.6;">A principal invernada, representando o CTG no
+            ENART e festivais estaduais.</p>
+        </div>
+        <div style="padding:1.5rem;background:#F8F3EB;border-left:3px solid #C9921A;">
+          <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:#2D1A0E;margin-bottom:0.5rem;">Xiru &
+            Individuais</h4>
+          <p style="font-size:0.85rem;color:#6B5240;line-height:1.6;">Participantes individuais e grupos especiais com
+            foco em modalidades específicas.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CULTURAL (dark) ===== -->
+  <section id="cultural" class="section-dark-photo py-20 px-6">
+    <div class="bg-layer"
+      style="background-image:url('https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=1800&q=70');"></div>
+    <div class="overlay-layer"></div>
+    <div class="content-layer max-w-6xl mx-auto">
+
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="reveal">
+          <img src="https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45?w=700&q=70" alt="Cultura gaúcha"
+            style="width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(0.7) brightness(0.85);" />
+        </div>
+        <div class="reveal">
+          <span class="section-label">Departamento</span>
+          <h2
+            style="font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,2.8rem);color:#FDFAF5;margin-bottom:1rem;">
+            Cultural</h2>
+          <div style="width:48px;height:2px;background:#C9921A;margin-bottom:1.5rem;"></div>
+          <p style="font-size:1rem;line-height:1.9;color:#C9A98E;margin-bottom:1rem;">
+            O Departamento Cultural é responsável por manter viva a chama das tradições além dos palcos.
+            Aqui, trabalhamos com o conhecimento, a literatura gaúcha, o chimarrão e os costumes
+            do campo.
+          </p>
+          <p style="font-size:1rem;line-height:1.9;color:#C9A98E;margin-bottom:2rem;">
+            A Gestão Cultural coordena eventos temáticos, palestras e atividades formativas.
+            O Departamento Jovem engaja a nova geração com atividades que conectam modernidade e tradição.
+          </p>
+          <div class="grid grid-cols-3 gap-4">
+            <div style="text-align:center;padding:1rem;border:1px solid rgba(201,146,26,0.3);">
+              <i class="fas fa-book-open"
+                style="color:#E8B84B;font-size:1.2rem;margin-bottom:0.5rem;display:block;"></i>
+              <p
+                style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.1em;color:#C9A98E;text-transform:uppercase;">
+                Coordenação</p>
+            </div>
+            <div style="text-align:center;padding:1rem;border:1px solid rgba(201,146,26,0.3);">
+              <i class="fas fa-tasks" style="color:#E8B84B;font-size:1.2rem;margin-bottom:0.5rem;display:block;"></i>
+              <p
+                style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.1em;color:#C9A98E;text-transform:uppercase;">
+                Gestão</p>
+            </div>
+            <div style="text-align:center;padding:1rem;border:1px solid rgba(201,146,26,0.3);">
+              <i class="fas fa-users" style="color:#E8B84B;font-size:1.2rem;margin-bottom:0.5rem;display:block;"></i>
+              <p
+                style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.1em;color:#C9A98E;text-transform:uppercase;">
+                Dep. Jovem</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CAMPEIRO (light) ===== -->
+  <section id="campeiro" class="section-cream py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="reveal">
+          <span class="section-label">Departamento</span>
+          <h2
+            style="font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,2.8rem);color:#2D1A0E;margin-bottom:1rem;">
+            Campeiro</h2>
+          <div style="width:48px;height:2px;background:#C9921A;margin-bottom:1.5rem;"></div>
+          <p style="font-size:1rem;line-height:1.9;color:#4A3322;margin-bottom:1rem;">
+            O Departamento Campeiro resgata e preserva as práticas e saberes da lida campeira —
+            a essência do gaúcho nascido nos pampas. Aqui, a relação entre o homem e o cavalo
+            é celebrada com respeito e maestria.
+          </p>
+          <p style="font-size:1rem;line-height:1.9;color:#4A3322;margin-bottom:2rem;">
+            Rodeios, corridas, trabalhos de campo e demonstrações de equitação fazem parte do
+            calendário do departamento, que também promove o ensino das técnicas campeiras
+            às novas gerações.
+          </p>
+          <a href="agenda.html" class="btn-dark">Ver Próximos Eventos</a>
+        </div>
+        <div class="reveal">
+          <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=700&q=70" alt="Cavalos gaúchos"
+            style="width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(0.85);" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-4 gap-8 pb-8" style="border-bottom:1px solid rgba(201,169,142,0.2);">
+        <div class="md:col-span-1">
+          <p
+            style="font-family:'Cinzel',serif;font-size:1rem;letter-spacing:0.1em;color:#E8D5C0;margin-bottom:0.25rem;">
+            CTG</p>
+          <p
+            style="font-family:'Playfair Display',serif;font-size:1.4rem;color:#E8B84B;font-style:italic;margin-bottom:0.5rem;">
+            Felipe Portinho</p>
+          <p style="font-size:0.8rem;color:#C9A98E;line-height:1.7;">Relembrar, honrando as tradições do Rio Grande do
+            Sul.</p>
+        </div>
+        <div>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">
+            O CTG</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+            <li><a href="o-ctg.html#historia" style="font-size:0.88rem;">História</a></li>
+            <li><a href="o-ctg.html#patronagem" style="font-size:0.88rem;">Patronagem</a></li>
+            <li><a href="o-ctg.html#estrutura" style="font-size:0.88rem;">Estrutura</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">
+            Departamentos</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+            <li><a href="#artistico" style="font-size:0.88rem;">Artístico</a></li>
+            <li><a href="#cultural" style="font-size:0.88rem;">Cultural</a></li>
+            <li><a href="#campeiro" style="font-size:0.88rem;">Campeiro</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4
+            style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.18em;color:#E8B84B;text-transform:uppercase;margin-bottom:1rem;">
+            Contato</h4>
+          <p style="font-size:0.85rem;color:#C9A98E;line-height:1.8;">Rua Alberto Balardin, 447<br />Marau —
+            RS<br />(54) 3342-5993</p>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 pt-6">
+        <p style="font-size:0.78rem;color:#6B5240;">© 2026 CTG Felipe Portinho — Todos os direitos reservados</p>
+        <p style="font-size:0.78rem;color:#6B5240;">Marau, Rio Grande do Sul, Brasil</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
